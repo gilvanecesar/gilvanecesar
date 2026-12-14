@@ -8,13 +8,17 @@ Hoje estou estudando Análise e Desenvolvimento de Sistemas e me aprofundando em
 
 ## 🚛 O que estou construindo
 
-**Quero Fretes**: plataforma que conecta embarcadores e caminhoneiros no mercado de transporte pesado.
+Produtos de código fechado, em produção ou em desenvolvimento:
 
-**TMS**: sistema de gestão de transporte com emissão de CT-e e MDF-e. Está em produção, com clientes pagantes.
+| Projeto | O que é | Stack |
+|---|---|---|
+| 🚚 **Quero Fretes** | Plataforma que conecta transportadoras e embarcadores a caminhoneiros autônomos validados | TypeScript |
+| 📄 **TMS** | Gestão de transporte com emissão de CT-e e MDF-e, em produção com clientes pagantes | TypeScript |
+| 🔧 **Oficina** | Sistema de gestão para oficinas mecânicas, com atualização automática | Rust · Tauri 2 |
+| 🤖 **Recepciona IA** | Atendimento automatizado com agentes de IA no WhatsApp | IA · WhatsApp |
+| 📊 **CRM** | CRM de prospecção e funil de vendas, multiempresa | TypeScript |
 
-**Vortek** ([vortekdev.com.br](https://vortekdev.com.br)): sistemas para pequenos negócios, como gestão de oficina mecânica e PDV com NFC-e (ambos em Rust com Tauri 2), além de atendimento com IA.
-
-**Agentes de IA sob demanda**: atendente de WhatsApp com onboarding feito por um agente, para o cliente ativar sem configurar nada.
+A **Vortek** ([vortekdev.com.br](https://vortekdev.com.br)) reúne os sistemas para pequenos negócios.
 
 ---
 
