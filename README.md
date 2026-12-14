@@ -10,9 +10,9 @@ Hoje estou estudando Análise e Desenvolvimento de Sistemas e me aprofundando em
 
 **Quero Fretes**: plataforma que conecta embarcadores e caminhoneiros no mercado de transporte pesado.
 
-**TMS**: sistema de gestão de transporte com módulo fiscal. Está em produção, com clientes pagantes.
+**TMS**: sistema de gestão de transporte com emissão de CT-e e MDF-e. Está em produção, com clientes pagantes.
 
-**Vortek** ([vortekdev.com.br](https://vortekdev.com.br)): sistemas para pequenos negócios, como gestão de oficina, PDV e atendimento com IA.
+**Vortek** ([vortekdev.com.br](https://vortekdev.com.br)): sistemas para pequenos negócios, como gestão de oficina mecânica e PDV com NFC-e (ambos em Rust com Tauri 2), além de atendimento com IA.
 
 **Agentes de IA sob demanda**: atendente de WhatsApp com onboarding feito por um agente, para o cliente ativar sem configurar nada.
 
@@ -30,9 +30,27 @@ Hoje estou estudando Análise e Desenvolvimento de Sistemas e me aprofundando em
 
 ---
 
+## 🧪 Projetos abertos em destaque
+
+- [**board-agentes**](https://github.com/gilvanecesar/board-agentes): bancada local para agentes de IA (Claude Code, Codex, Gemini e opencode), com fila por projeto, esteira de conferência e memória.
+- [**obra**](https://github.com/gilvanecesar/obra): equipe de agentes (engenheiro, QA, revisor e PR) trabalhando na mesma tarefa, cada um numa cópia isolada do repositório.
+- [**obra-qa**](https://github.com/gilvanecesar/obra-qa): agente de QA baseado em evidências, com testes isolados e relatórios em PDF. Protótipo de hackathon.
+- [**despachante-qf**](https://github.com/gilvanecesar/despachante-qf): agente que cota frete por iMessage usando a inteligência de preço do Quero Fretes. Feito no hackathon Plow x Hermes.
+- [**video-cuts**](https://github.com/gilvanecesar/video-cuts): agente com número de telefone que transforma gravações em cortes prontos para publicar.
+
+---
+
 ## 🛠️ Ferramentas
 
-`TypeScript` · `Python` · `Docker` · `Linux` · `Ollama` · `Claude Code` · `Git`
+**Linguagens:** `TypeScript` · `JavaScript` · `Python` · `Rust` · `C#` · `Shell`
+
+**Desktop e web:** `Tauri 2` · `Node.js` · `Flask` · `Streamlit` · `WinForms`
+
+**IA:** `Claude Code` · `Codex` · `Gemini` · `Ollama` · `Open WebUI` · `DINOv2` · agentes multi-agente
+
+**Fiscal:** `NFC-e` · `CT-e` · `MDF-e`
+
+**Infra:** `Docker` · `Linux` · `Git` · `GitHub`
 
 ---
 
